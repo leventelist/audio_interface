@@ -10,7 +10,7 @@ Rev "v1.0.0"
 Comp "Logonex Bt."
 Comment1 ""
 Comment2 ""
-Comment3 "HA5OGL"
+Comment3 "HA 5 OGL"
 Comment4 "Drawn by Levente Kovacs"
 $EndDescr
 $Comp
