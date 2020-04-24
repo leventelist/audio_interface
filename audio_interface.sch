@@ -6,7 +6,7 @@ encoding utf-8
 Sheet 1 1
 Title "Audio interface for dgital modes"
 Date "2020-04-21"
-Rev "v1.0.1"
+Rev "v1.0.2"
 Comp "Logonex Bt."
 Comment1 ""
 Comment2 ""

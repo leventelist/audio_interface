@@ -13,7 +13,7 @@
   (title_block
     (title "Audio Interface")
     (date 2020-04-21)
-    (rev v1.0.1)
+    (rev v1.0.2)
     (company "Logonex Bt.")
     (comment 3 "HA 5 OGL")
     (comment 4 "Drawn By Levente Kovacs")
@@ -987,7 +987,7 @@
     (arrow2a (pts (xy 103.6 127.5) (xy 104.186421 126.373496)))
     (arrow2b (pts (xy 103.6 127.5) (xy 103.013579 126.373496)))
   )
-  (gr_text v1.0.1 (at 138.5 113.2) (layer F.Cu)
+  (gr_text v1.0.2 (at 138.5 113.2) (layer F.Cu)
     (effects (font (size 1 1) (thickness 0.15)))
   )
   (gr_text "Link PTT GND and Analogue GND" (at 135 126) (layer F.SilkS)
