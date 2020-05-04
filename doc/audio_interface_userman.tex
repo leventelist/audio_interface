@@ -1,0 +1,200 @@
+\documentclass[12pt,a4paper,oneside]{article}
+\usepackage{fancyhdr}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{sectsty}
+\usepackage{url}
+\usepackage{makecell}
+\usepackage[left=2.00cm, right=2.00cm, top=3.00cm, bottom=3.00cm]{geometry}
+\author{Kovács Levente}
+\title{User manual}
+
+%Setting the section font to something else
+\allsectionsfont{\sffamily}
+
+%start collecting things to the index
+\makeindex
+
+\newcommand{\tit}{Audio interface for digital modes}
+\newcommand{\version}{v1.0.0}
+
+\pagestyle{fancy}
+\lhead{\url{www.logonex.eu}}
+
+\fancyhead[R]{
+	\includegraphics[width=3cm]{img/logo.eps}
+}
+
+\fancyfoot[L]{\textcopyright Logonex Bt}
+\fancyfoot[R]{\thepage}
+\fancyfoot[C]{ }
+
+
+
+\begin{document}
+
+
+
+	\begin{titlepage}
+		\begin{center}
+
+			{\huge \bf \tit}
+
+			\vspace{3cm}
+
+			{\Large User's manual}
+
+			\vspace{2cm}
+
+
+			\begin{center}
+				\includegraphics[width=0.8\linewidth]{img/audio_interface_top}
+			\end{center}
+
+
+			{\Large \version}
+
+			\vfill
+
+		\end{center}
+
+		\date \hfill \includegraphics[width=3cm]{img/logo.eps}
+
+	\end{titlepage}
+
+
+	\tableofcontents
+
+	\pagebreak
+
+\section{Introduction}
+
+The audio interface connects any amateur radio to your computer's sound card. It is an essential tool to work in FT8, PSK, RTTY and other digital modes.
+
+\section{Features}
+
+\begin{itemize}
+	\item Galvanic isolation
+	\item Digital and analogue ground isolation
+	\item Option to link digital and analog ground on both radio and computer side
+	\item Multi-turn trimmer potentiometers to adjust TX and RX attenuation
+	\item Wide frequency range: 0.25dB at 200Hz to 4kHz
+\end{itemize}
+
+\section{Theory of operation}
+
+The device consists of two line matching transformer that provides galvanic insulation in TX and RX paths. The PTT is isolated using an optocoupler.
+
+\section{Assembly}
+
+\subsection{PCB assembly}
+
+If you ordered bare PCB, you should do the following:
+
+\begin{itemize}
+	\item Rinse the PCB with alcohol
+	\item Let the PCB dry
+	\item Solder R101 and D101
+	\item Solder U101
+	\item Solder the transformers
+	\item Solder the potentiometers
+\end{itemize}
+
+\subsection{Unit assembly}
+
+Once you have a built pcb, you should attach cables to the device. There are 2.5mm holes for cable fixing.
+
+\begin{table}[ht!]
+	\centering
+	\begin{tabular}{|c|c|p{5cm}|}
+		\hline
+		Signal&Pad reference&Commnet\\
+		\hline
+		Computer microphone&J101&Connect this to the tip of the microphone input\\
+		\hline
+		Analogue GND (Computer)&J102&\\
+		\hline
+		Computer speaker&J103&Connect this to the the tip of the speaker output\\
+		\hline
+		Analogue GND&J104&\\
+		\hline
+		PTT input&J105&Connect this to the PTT source. This is usually the RTS signal of a serial port. (pin 7 of DB9F connector)\\
+		\hline
+		PTT GND&J105&Connect this to the PTT GND. This is usually the GND signal of a serial port. (pin 5 of DB9F connector)\\
+		\hline
+		Radio data output&J107&Connect this to the data output of your radio\\
+		\hline
+		Analogue GND&J108&\\
+		\hline
+		Radio data input&J109&Connect this to the data input of your radio\\
+		\hline
+		Analogue GND (Radio)&J110&\\
+		\hline
+		PTT output&J111&Connect this to the PTT input of your radio.\\
+		\hline
+		PTT GND (Radio)&J112&Connect this to the PTT GND of your radio.\\
+		\hline
+	\end{tabular}
+	\caption{\label{tab:conn}Board connection}
+\end{table}
+
+\subsection{Testing}
+
+Test each input and output to shorts.
+
+\section{Setup}
+
+Connect to the radio, and to the sound card.
+
+\subsection{Initioal settings}
+
+\subsection{RX level}
+
+\subsection{TX level}
+
+\section{Usage}
+
+Have DX's with it!
+
+\section{Technical support}
+
+For technical support, please refer to the contact information shown in table \ref{tab:contact}.
+
+
+\begin{table}[ht!]
+	\centering
+	\begin{tabular}{|c|c|}
+		\hline
+		Email&\url{lev@logonex.eu}\\
+		\hline
+		Phone&+36705071002\\
+		\hline
+		www&\url{http://www.logonex.eu}\\
+		\hline
+		Address&\makecell{Logonex Bt.\\Logodi u. 23\\1012 Budapest\\Hungary}\\
+		\hline
+	\end{tabular}
+	\caption{\label{tab:contact}Contact information}
+\end{table}
+
+\pagebreak
+
+73s and have good DX! de HA 5 OGL
+
+\vfill
+
+\begin{center}
+	\includegraphics[width=0.7\linewidth]{img/logo}
+\end{center}
+
+\vspace{1cm}
+
+\begin{center}
+	\includegraphics[width=0.3\linewidth]{img/CEmarking_logo280x200}
+\end{center}
+
+\end{document}
