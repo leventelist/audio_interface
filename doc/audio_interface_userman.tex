@@ -2,6 +2,10 @@
 \usepackage{fancyhdr}
 \usepackage[utf8]{inputenc}
 \usepackage[english]{babel}
+\setcounter{secnumdepth}{5}
+\setcounter{tocdepth}{5}
+\setlength\parskip{\medskipamount}
+\setlength\parindent{0pt}
 \usepackage{amsmath}
 \usepackage{amsfonts}
 \usepackage{amssymb}
@@ -12,6 +16,9 @@
 \usepackage[left=2.00cm, right=2.00cm, top=3.00cm, bottom=3.00cm]{geometry}
 \author{Kovács Levente}
 \title{User manual}
+\usepackage{pdfpages}
+\usepackage{float}
+\usepackage{datetime2}
 
 %Setting the section font to something else
 \allsectionsfont{\sffamily}
@@ -19,8 +26,8 @@
 %start collecting things to the index
 \makeindex
 
-\newcommand{\tit}{Audio interface for digital modes}
-\newcommand{\version}{v1.0.0}
+\newcommand{\tit}{Audio interface for HAM radio soundcard interconnect}
+\newcommand{\version}{v1.0.2}
 
 \pagestyle{fancy}
 \lhead{\url{www.logonex.eu}}
@@ -29,7 +36,7 @@
 	\includegraphics[width=3cm]{img/logo.eps}
 }
 
-\fancyfoot[L]{\textcopyright Logonex Bt}
+\fancyfoot[L]{\textcopyright Logonex Bt.}
 \fancyfoot[R]{\thepage}
 \fancyfoot[C]{ }
 
@@ -55,17 +62,15 @@
 				\includegraphics[width=0.8\linewidth]{img/audio_interface_top}
 			\end{center}
 
-
 			{\Large \version}
 
 			\vfill
 
 		\end{center}
 
-		\date \hfill \includegraphics[width=3cm]{img/logo.eps}
+		\today \hfill \includegraphics[width=3cm]{img/logo.eps}
 
 	\end{titlepage}
-
 
 	\tableofcontents
 
@@ -87,7 +92,13 @@ The audio interface connects any amateur radio to your computer's sound card. It
 
 \section{Theory of operation}
 
-The device consists of two line matching transformer that provides galvanic insulation in TX and RX paths. The PTT is isolated using an optocoupler.
+The device consists of two line matching transformer that provides galvanic insulation in TX and RX paths. The transformers exhibit low insertion loss on a wide frequency range.
+
+The PTT is isolated using an optocoupler.
+
+\subsection{Schematics}
+
+	\includepdf[pages={1-},scale=1,landscape=true,turn=false]{img/audio_interface.pdf}
 
 \section{Assembly}
 
@@ -110,28 +121,32 @@ On table \ref{tab:bom}, you can see the bill of material.
 
 \begin{table}[ht!]
 	\centering
-	\begin{tabular}{|c|c|p{2cm}|c|p{5cm}|c|}
+	\begin{tabular}{|c|c|p{2cm}|c|p{5cm}|}
 		\hline
-		Nr&Count&RefDes&Value&Footprint&Ordering code\\
+		Nr&Count&RefDes&Value&Footprint\\
 		\hline \hline
-		1&2&RV101, RV102&10k&Potentiometer\_THT: Potentiometer\_Bourns\_3296W\_Vertical&05-05-89\\ 
+		1&2&RV101, RV102&10k&Potentiometer\_THT: Potentiometer\_Bourns\_3296W\_Vertical\\ 
 		\hline
-		2&1&U101&TLP185&l\_optocoupler: 11-4M1S&84-00-94\\
+		2&1&U101&TLP185&l\_optocoupler: 11-4M1S\\
 		\hline
-		3&1&R101&1.2k&Resistor\_SMD: R\_1206\_3216Metric&80-37-77\\
+		3&1&R101&1.2k&Resistor\_SMD: R\_1206\_3216Metric\\
 		\hline
-		4&2&T101, T102&SM-LP-5001&l\_transformer: SM\_LP\_5001&55-01-09\\
+		4&2&T101, T102&SM-LP-5001&l\_transformer: SM\_LP\_5001\\
 		\hline
-		5&1&D101&TS4148&Diode\_SMD: D\_1206\_3216Metric&83-00-86\\
+		5&1&D101&TS4148&Diode\_SMD: D\_1206\_3216Metric\\
 		\hline
 	\end{tabular}
 	\caption{\label{tab:bom}Bill of material}
 \end{table}
 
 
-\subsection{Unit assembly}
+\subsection{Testing}
 
-Once you have a built pcb, you should attach cables to the device. There are 2.5mm holes for cable fixing.
+Test each input and output to shorts. The input and output terminals to ground should measure about 100 $\Omega$ to the ground. Test the input of the PTT circuit with a diode measurement function of a DVM. It should measure around 1.5V.
+
+\section{Setup}
+
+Once you have a built pcb, you should attach cables to the device. Table \ref{tab:conn}. gives a hint how to connect your sondcard and radio to the PCB. There are 2.5mm holes for cable fixing. It is recommended to use a dedicated soundcard for digital modes. Connecting this PCB to a cheap USB soundcard gives a high performance interface.
 
 \begin{table}[ht!]
 	\centering
@@ -167,28 +182,39 @@ Once you have a built pcb, you should attach cables to the device. There are 2.5
 	\caption{\label{tab:conn}Board connection}
 \end{table}
 
-\subsection{Testing}
+\begin{figure}[ht!]
+	\centering
+	\includegraphics[width=1\linewidth]{img/P5036159.jpg}
+	\caption[Wiring of the board]{Wiring of the board}
+	\label{fig:p5036159}
+\end{figure}
 
-Test each input and output to shorts.
+Figure \ref{fig:p5036159}. gives a hint how to wire your board. The top left is the microphone input of your computer, the bottom left is the speaker output of your computer. The top right goes to the data output of your rig, while the bottom right connects to the data input of your rig.
 
-\section{Setup}
 
-Connect to the radio, and to the sound card.
+\subsection{Initial settings}
 
-\subsection{Initioal settings}
+Before you start to set the levels on the board, make sure everything else is set to 0dB or 100\% volume. Even your modem software (such as WSJT-X or FLDigi) shall be configured to 0dB output attenuation. Make sure your sound card doesn't distort the signal.
+
+Once done, rotate both potentiometers counterclockwise until you hear soft click sound. Tune your radio to a stable station. It can be anything with a narrow bandwidth, such as PSK31, CW. Set the RF gain to 0, and switch off AGC for now. Carefully adjust the RF gain to a point, where the audio is not distorted.
+
+If you must select meter display of your rig, make ALC visible.
 
 \subsection{RX level}
 
+Look at the waterfall of your modem software such as FLDigi. Rotate the RX Level potentiometer (RV101) to the point where you can't see side bands. Leaving AGC switched off while in digital mode is recommended.
+
 \subsection{TX level}
+
+Select an empty frequency. Set your output power to the minimum. You might ask QRL using CW, if it is appropriate. Engage the tune function of your modem software. Rotate the TX level (RV102) potentiometer until your ALC starts to reduce output power. If you don't have ALC meter, stop when your output power reaches the previously set power level.
 
 \section{Usage}
 
-Have DXs with it!
+You don't need any other adjustments.
 
 \section{Technical support}
 
 For technical support, please refer to the contact information shown in table \ref{tab:contact}.
-
 
 \begin{table}[ht!]
 	\centering
