@@ -78,7 +78,13 @@
 
 \section{Introduction}
 
-The audio interface connects any amateur radio to your computer's sound card. It is an essential tool to work in FT8, PSK, RTTY and other digital modes.
+The audio interface connects any amateur radio to your computer's sound card. It is an essential tool to work in FT8, PSK, RTTY, and packet radio or other digital modes.
+
+It also features a PTT (Push To Talk) circuit, which can be used to key the radio. The PTT circuit is isolated from the computer using an optocoupler.
+
+The interface has an optically islated CW keying circuit. This is used to key the radio in CW mode. The CW keying circuit is isolated from the computer using an optocoupler.
+
+The interface is designed to be used with a sound card. It provides galvanic isolation between the radio and the computer. The interface is designed to be used with a sound card. It provides galvanic isolation between the radio and the computer.
 
 \section{Features}
 
@@ -86,7 +92,8 @@ The audio interface connects any amateur radio to your computer's sound card. It
 	\item Galvanic isolation
 	\item Digital and analogue ground isolation
 	\item Option to link digital and analog ground on both radio and computer side
-	\item Multi-turn trimmer potentiometers to adjust TX and RX attenuation
+	\item PTT keying
+	\item CW keying
 	\item Wide frequency range: 0.25dB at 200Hz to 4kHz
 \end{itemize}
 
@@ -94,7 +101,7 @@ The audio interface connects any amateur radio to your computer's sound card. It
 
 The device consists of two line matching transformer that provides galvanic insulation in TX and RX paths. The transformers exhibit low insertion loss on a wide frequency range.
 
-The PTT is isolated using an optocoupler.
+The PTT and CW keyer is isolated using optocoupleres.
 
 \subsection{Schematics}
 
@@ -109,10 +116,10 @@ If you ordered bare PCB, you should do the following:
 \begin{itemize}
 	\item Rinse the PCB with alcohol
 	\item Let the PCB dry
-	\item Solder R101 and D101
-	\item Solder U101
-	\item Solder the transformers
-	\item Solder the potentiometers
+	\item Solder the U101 and U102 (TLP185 optocoupler)
+	\item Solder D102 and D101
+	\item Solder the rest of the SMD components
+	\item Solder the connectors
 \end{itemize}
 
 
@@ -128,7 +135,7 @@ On table \ref{tab:bom}, you can see the bill of material.
 		\hline
 		Nr&Count&RefDes&Value&Footprint\\
 		\hline \hline
-		1&2&RV101, RV102&10k&Potentiometer\_THT: Potentiometer\_Bourns\_3296W\_Vertical\\ 
+		1&2&RV101, RV102&10k&Potentiometer\_THT: Potentiometer\_Bourns\_3296W\_Vertical\\
 		\hline
 		2&1&U101&TLP185&l\_optocoupler: 11-4M1S\\
 		\hline
