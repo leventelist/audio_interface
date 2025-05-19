@@ -7,7 +7,7 @@
 	(title_block
 		(title "Audio interface for dgital modes")
 		(date "2020-04-21")
-		(rev "v1.0.3")
+		(rev "v1.1.0")
 		(company "Logonex Bt.")
 		(comment 3 "HA 5 OGL")
 		(comment 4 "Drawn by Levente Kovacs")
