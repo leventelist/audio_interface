@@ -965,6 +965,235 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "default:levcsi_database/185"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Q"
+				(at 5.08 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "BC847C"
+				(at 5.08 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.08 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "NPN transistor, base/emitter/collector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value2" "0.1A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value3" "45V"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "id" "185"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "BJT"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Package_TO_SOT_SMD:SOT-23"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "levcsi_database/185_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 0.635 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.905) (xy 0.635 -1.905)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.27 0)
+					(radius 2.8194)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "levcsi_database/185_1_1"
+				(polyline
+					(pts
+						(xy 0.635 0.635) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -0.635) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "E"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "default:levcsi_database/330"
 			(pin_names
 				(offset 1.016)
@@ -2772,16 +3001,11 @@
 		)
 		(uuid "c5ecc7fc-4990-4424-a0e3-78a045d45db0")
 	)
-	(text "Link PTT GND and Analogue GND"
-		(exclude_from_sim no)
-		(at 98.298 165.354 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f641e35f-dbfe-4b7a-a159-3bd88f1f0a0a")
+	(junction
+		(at 113.03 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "21339deb-738b-42fc-8f3b-252761b2ac41")
 	)
 	(junction
 		(at 231.14 73.66)
@@ -2808,6 +3032,12 @@
 		(uuid "5a1438ce-ab67-4392-98a0-fe02c53eba48")
 	)
 	(junction
+		(at 139.7 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5b9e522b-3136-48b3-ad2d-066f2680ec64")
+	)
+	(junction
 		(at 27.94 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2826,6 +3056,24 @@
 		(uuid "6ddc5a7c-6838-40a3-b33a-1a54ff6adbfe")
 	)
 	(junction
+		(at 89.535 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "894849a0-59b4-40b0-8a3f-4f5dcc54c4c3")
+	)
+	(junction
+		(at 109.855 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "912df3bd-2b40-4b37-89e5-c9d641b5ba1e")
+	)
+	(junction
+		(at 140.335 20.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "94d380d4-c332-49e4-ac50-849c1e8e8f8e")
+	)
+	(junction
 		(at 105.41 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2838,10 +3086,28 @@
 		(uuid "a0956c44-9f76-4cbf-91a3-c0360f500cea")
 	)
 	(junction
-		(at 95.25 152.4)
+		(at 138.43 133.35)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "c9a7c20d-b212-4ff3-b936-0c3541dc9150")
+		(uuid "a9fbd8d3-88b8-42c3-b931-810aeeee3e91")
+	)
+	(junction
+		(at 140.335 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aff5946c-fab3-4dfa-98b5-fc4713ac0a10")
+	)
+	(junction
+		(at 108.585 20.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f65bd536-b7d0-43c7-9b47-77c168a3c4d1")
+	)
+	(junction
+		(at 108.585 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fa87efa2-f4f2-4611-9760-229548cfd6e7")
 	)
 	(no_connect
 		(at 43.18 151.13)
@@ -2873,6 +3139,16 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 45.085) (xy 140.335 45.085)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "012ec491-7430-4c8b-a4e1-3cac853109b4")
+	)
+	(wire
+		(pts
 			(xy 105.41 133.35) (xy 105.41 138.43)
 		)
 		(stroke
@@ -2880,6 +3156,16 @@
 			(type default)
 		)
 		(uuid "022e3f3a-6310-4136-9c46-c8082ee9e323")
+	)
+	(wire
+		(pts
+			(xy 121.92 50.8) (xy 108.585 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02b45195-958e-43cb-9d08-839ee3154829")
 	)
 	(wire
 		(pts
@@ -2913,13 +3199,43 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 20.32) (xy 120.65 20.32)
+			(xy 73.66 20.32) (xy 108.585 20.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "074b2d4b-eda6-434a-b8c6-3fcddcc87237")
+	)
+	(wire
+		(pts
+			(xy 128.27 153.035) (xy 128.27 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b8ba2f9-3423-4cb5-a269-9c752250f869")
+	)
+	(wire
+		(pts
+			(xy 128.27 115.57) (xy 128.27 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0cd85855-d92f-4b9b-9dcb-66765f1cec2c")
+	)
+	(wire
+		(pts
+			(xy 138.43 133.35) (xy 222.25 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0dbb73de-137f-4925-aacb-e3167798f1b6")
 	)
 	(wire
 		(pts
@@ -2953,13 +3269,23 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 95.25) (xy 105.41 95.25)
+			(xy 118.11 95.25) (xy 109.855 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "1f4c7e00-f9d7-44c7-b6be-fe102fc519eb")
+	)
+	(wire
+		(pts
+			(xy 120.65 110.49) (xy 109.855 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21e32e1d-9df8-4f7d-b388-36d1aa5ff432")
 	)
 	(wire
 		(pts
@@ -2983,6 +3309,16 @@
 	)
 	(wire
 		(pts
+			(xy 135.255 182.88) (xy 135.255 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2af89a74-4734-4012-b9be-e1c8e9afa113")
+	)
+	(wire
+		(pts
 			(xy 105.41 95.25) (xy 93.98 95.25)
 		)
 		(stroke
@@ -2990,6 +3326,16 @@
 			(type default)
 		)
 		(uuid "2d281e86-b1cb-4758-92ae-069ac2d9f517")
+	)
+	(wire
+		(pts
+			(xy 140.335 50.8) (xy 140.335 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e8bc7d2-b058-4853-bc1f-d1202df1d634")
 	)
 	(wire
 		(pts
@@ -3003,6 +3349,16 @@
 	)
 	(wire
 		(pts
+			(xy 108.585 45.085) (xy 108.585 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3369a511-6090-4b74-afee-cb5a5813edd9")
+	)
+	(wire
+		(pts
 			(xy 130.81 71.12) (xy 130.81 73.66)
 		)
 		(stroke
@@ -3010,6 +3366,16 @@
 			(type default)
 		)
 		(uuid "357f8ed7-02b6-4d2d-860e-a8bcc0d7a10d")
+	)
+	(wire
+		(pts
+			(xy 105.41 133.35) (xy 113.03 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a044ff4-4de0-44b0-b006-df628471ff0c")
 	)
 	(wire
 		(pts
@@ -3043,13 +3409,23 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 60.96) (xy 233.68 60.96)
+			(xy 130.81 60.96) (xy 140.335 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "438c3d65-ae7d-4124-a3df-042e8a4a442e")
+	)
+	(wire
+		(pts
+			(xy 113.03 147.955) (xy 113.03 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46d68892-e3d2-42ab-9479-5ac10ed570b3")
 	)
 	(wire
 		(pts
@@ -3063,7 +3439,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 152.4) (xy 105.41 152.4)
+			(xy 89.535 152.4) (xy 105.41 152.4)
 		)
 		(stroke
 			(width 0)
@@ -3093,7 +3469,37 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 60.96) (xy 120.65 60.96)
+			(xy 140.335 20.32) (xy 195.58 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "521a60aa-e040-4a5e-8b13-0dccbd66082e")
+	)
+	(wire
+		(pts
+			(xy 108.585 20.32) (xy 120.65 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "556261b8-c187-4108-aa65-22dda840dcab")
+	)
+	(wire
+		(pts
+			(xy 130.81 182.88) (xy 135.255 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55875829-56d9-437d-9f9f-75b39c64cb8a")
+	)
+	(wire
+		(pts
+			(xy 81.28 60.96) (xy 108.585 60.96)
 		)
 		(stroke
 			(width 0)
@@ -3163,13 +3569,33 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 167.64) (xy 95.25 163.83)
+			(xy 113.03 133.35) (xy 118.11 133.35)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "74614650-5405-4505-8a0e-6c3a2069ef3b")
+		(uuid "7587d7cf-c4c3-4a61-bda3-e0598d65e234")
+	)
+	(wire
+		(pts
+			(xy 140.335 45.085) (xy 140.335 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a80dbdd-1f73-43b8-b272-fc27eb89ef8a")
+	)
+	(wire
+		(pts
+			(xy 129.54 50.8) (xy 140.335 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bc1b6e1-1f66-45f0-bc17-afdfa5449a19")
 	)
 	(wire
 		(pts
@@ -3190,6 +3616,16 @@
 			(type default)
 		)
 		(uuid "7f8f1680-18a7-4b48-a9e2-a97474f2f224")
+	)
+	(wire
+		(pts
+			(xy 128.27 105.41) (xy 139.7 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82cd5f9c-04f3-470c-9623-bc82ccc0526c")
 	)
 	(wire
 		(pts
@@ -3233,6 +3669,26 @@
 	)
 	(wire
 		(pts
+			(xy 89.535 163.83) (xy 89.535 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e2dd086-89d0-4ed7-9cc1-bf328294547e")
+	)
+	(wire
+		(pts
+			(xy 139.7 95.25) (xy 215.9 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95aa819c-3739-40aa-a316-47c9c0e24f46")
+	)
+	(wire
+		(pts
 			(xy 133.35 100.33) (xy 151.13 100.33)
 		)
 		(stroke
@@ -3260,6 +3716,16 @@
 			(type default)
 		)
 		(uuid "98a761ba-fc60-44de-ab82-d40bc8e28fba")
+	)
+	(wire
+		(pts
+			(xy 109.855 110.49) (xy 109.855 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9eaed0fc-1240-46db-8c17-faef583d5bb6")
 	)
 	(wire
 		(pts
@@ -3323,6 +3789,26 @@
 	)
 	(wire
 		(pts
+			(xy 109.855 95.25) (xy 105.41 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab2a7bc8-9f05-4942-9efa-97c1410a824c")
+	)
+	(wire
+		(pts
+			(xy 140.335 60.96) (xy 233.68 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b24ba048-6d87-42c4-8654-7dcf8d0c9d07")
+	)
+	(wire
+		(pts
 			(xy 35.56 161.29) (xy 35.56 165.1)
 		)
 		(stroke
@@ -3333,7 +3819,17 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 152.4) (xy 95.25 152.4)
+			(xy 120.65 147.955) (xy 113.03 147.955)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b77e1092-6e3b-400d-8a10-c8f0d47b5696")
+	)
+	(wire
+		(pts
+			(xy 81.28 152.4) (xy 89.535 152.4)
 		)
 		(stroke
 			(width 0)
@@ -3353,6 +3849,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 133.35) (xy 138.43 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2fa2f6c-5011-47e1-aa97-35d0ca314753")
+	)
+	(wire
+		(pts
 			(xy 43.18 140.97) (xy 72.39 140.97)
 		)
 		(stroke
@@ -3360,6 +3866,16 @@
 			(type default)
 		)
 		(uuid "c42ed614-0678-42f9-955e-cd5751f2c8cf")
+	)
+	(wire
+		(pts
+			(xy 128.27 142.875) (xy 138.43 142.875)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4dea9c2-42ca-43c3-91d4-e0dd9d586e0c")
 	)
 	(wire
 		(pts
@@ -3393,13 +3909,13 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 133.35) (xy 222.25 133.35)
+			(xy 138.43 142.875) (xy 138.43 133.35)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c90636b4-8063-4dbf-a004-a6d923cd1dff")
+		(uuid "ca48287d-a428-4b15-9524-f25de070e2ff")
 	)
 	(wire
 		(pts
@@ -3433,7 +3949,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 20.32) (xy 195.58 20.32)
+			(xy 130.81 20.32) (xy 140.335 20.32)
 		)
 		(stroke
 			(width 0)
@@ -3453,7 +3969,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 95.25) (xy 215.9 95.25)
+			(xy 133.35 95.25) (xy 139.7 95.25)
 		)
 		(stroke
 			(width 0)
@@ -3473,16 +3989,6 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 133.35) (xy 105.41 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d66408e0-f294-4beb-b6bf-f7f2cb28870c")
-	)
-	(wire
-		(pts
 			(xy 151.13 100.33) (xy 151.13 106.68)
 		)
 		(stroke
@@ -3490,6 +3996,36 @@
 			(type default)
 		)
 		(uuid "d8f77fad-457d-42c4-95e6-f006acf6b4ab")
+	)
+	(wire
+		(pts
+			(xy 121.92 45.085) (xy 108.585 45.085)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbcf34ac-3c41-4a86-95a1-8513f221b883")
+	)
+	(wire
+		(pts
+			(xy 108.585 50.8) (xy 108.585 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbf3234c-43b3-474f-9589-89de8eb7eff5")
+	)
+	(wire
+		(pts
+			(xy 123.19 182.88) (xy 114.3 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de233e58-07d5-4a77-9461-41f6aa6e48c3")
 	)
 	(wire
 		(pts
@@ -3510,6 +4046,46 @@
 			(type default)
 		)
 		(uuid "e8343b37-bd3a-4c84-994f-d99d30e2751b")
+	)
+	(wire
+		(pts
+			(xy 108.585 60.96) (xy 120.65 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e872965d-be6b-480d-9932-644804e40d7c")
+	)
+	(wire
+		(pts
+			(xy 139.7 105.41) (xy 139.7 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9d2d40d-2cc7-4a3d-adb4-ed298e957190")
+	)
+	(wire
+		(pts
+			(xy 89.535 152.4) (xy 89.535 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edd7615d-51b6-49d5-b4a4-3aba8e92f435")
+	)
+	(wire
+		(pts
+			(xy 114.3 182.88) (xy 114.3 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f16d7ab9-a3af-4446-8b0e-186e5c77304a")
 	)
 	(wire
 		(pts
@@ -3550,16 +4126,6 @@
 			(type default)
 		)
 		(uuid "fbc9db17-ba60-4c07-b3bc-387464cccff7")
-	)
-	(wire
-		(pts
-			(xy 95.25 156.21) (xy 95.25 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fd2774e8-a4ce-432a-9e6b-a8a17662ec5a")
 	)
 	(label "RX_OUT"
 		(at 53.34 43.18 0)
@@ -3952,7 +4518,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 95.25 160.02 270)
+		(at 127 182.88 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3960,7 +4526,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005ea001a4")
 		(property "Reference" "JP101"
-			(at 96.9772 158.8516 90)
+			(at 123.952 178.308 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3969,16 +4535,17 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 96.9772 161.163 90)
+			(at 128.143 181.1528 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 95.25 160.02 0)
+			(at 127 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3987,7 +4554,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 95.25 160.02 0)
+			(at 127 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3996,7 +4563,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 95.25 160.02 0)
+			(at 127 182.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4005,7 +4572,7 @@
 			)
 		)
 		(property "id" "0"
-			(at 95.25 160.02 90)
+			(at 127 182.88 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4295,7 +4862,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDA")
-		(at 95.25 167.64 0)
+		(at 114.3 187.96 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4303,7 +4870,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005ea36d76")
 		(property "Reference" "#PWR0108"
-			(at 95.25 173.99 0)
+			(at 114.3 194.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4312,7 +4879,7 @@
 			)
 		)
 		(property "Value" "GNDA"
-			(at 95.377 172.0342 0)
+			(at 114.427 192.3542 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4320,7 +4887,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 95.25 167.64 0)
+			(at 114.3 187.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4329,7 +4896,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 167.64 0)
+			(at 114.3 187.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4338,7 +4905,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
-			(at 95.25 167.64 0)
+			(at 114.3 187.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4853,6 +5420,150 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 89.535 167.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "213ceaa6-c0f2-48c7-9b68-bdbad43af3ae")
+		(property "Reference" "#PWR0116"
+			(at 89.535 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 89.662 172.0342 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 89.535 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 89.535 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 89.535 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8e0850f9-a133-493f-bd36-e7b28f8089bb")
+		)
+		(instances
+			(project "audio_interface"
+				(path "/ec3f6391-7407-4c27-99e3-1644552e971a"
+					(reference "#PWR0116")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 125.73 50.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "42b4cfe0-a6bb-4f50-9bee-0827e45f8f41")
+		(property "Reference" "JP103"
+			(at 128.778 48.768 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 126.873 49.0728 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 125.73 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 125.73 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 125.73 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "id" "0"
+			(at 125.73 50.8 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "53c3bc7f-3308-408a-a4e3-9168112b199b")
+		)
+		(pin "1"
+			(uuid "e0f68833-905b-4a98-85f6-6db2e1a214f4")
+		)
+		(instances
+			(project "audio_interface"
+				(path "/ec3f6391-7407-4c27-99e3-1644552e971a"
+					(reference "JP103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D")
 		(at 105.41 104.14 270)
 		(unit 1)
@@ -4947,6 +5658,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 135.255 187.96 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4f0bb25e-bf96-4a06-bba9-f2ca47326258")
+		(property "Reference" "#PWR0117"
+			(at 135.255 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 135.382 192.3542 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 135.255 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.255 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 135.255 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "073c1370-8084-4d10-9c47-7e1bf5fd9a67")
+		)
+		(instances
+			(project "audio_interface"
+				(path "/ec3f6391-7407-4c27-99e3-1644552e971a"
+					(reference "#PWR0117")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND1")
 		(at 81.28 157.48 0)
 		(unit 1)
@@ -5007,6 +5783,150 @@
 			(project "audio_interface"
 				(path "/ec3f6391-7407-4c27-99e3-1644552e971a"
 					(reference "#PWR0113")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 89.535 160.02 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6d503ae0-1a01-41ba-9c21-f6105ec7c94b")
+		(property "Reference" "JP104"
+			(at 91.2622 158.8516 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 91.2622 161.163 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 89.535 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 89.535 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 89.535 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "id" "0"
+			(at 89.535 160.02 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "7dafde9c-fad8-4263-a100-8db64ddbd19b")
+		)
+		(pin "1"
+			(uuid "b9308f98-8763-47d8-9fd8-bdd5e2f79778")
+		)
+		(instances
+			(project "audio_interface"
+				(path "/ec3f6391-7407-4c27-99e3-1644552e971a"
+					(reference "JP104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 128.27 116.84 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7ca96a6a-8330-4003-ab05-82aadaf3b5be")
+		(property "Reference" "#PWR0109"
+			(at 128.27 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 128.397 121.2342 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 128.27 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 128.27 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e45239dc-103f-4cbb-aa36-2609d2bf7557")
+		)
+		(instances
+			(project "audio_interface"
+				(path "/ec3f6391-7407-4c27-99e3-1644552e971a"
+					(reference "#PWR0109")
 					(unit 1)
 				)
 			)
@@ -5255,6 +6175,185 @@
 		)
 	)
 	(symbol
+		(lib_id "default:levcsi_database/185")
+		(at 125.73 110.49 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a7122463-d6b6-475e-8707-717f8a37cf77")
+		(property "Reference" "Q101"
+			(at 130.81 109.2199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BC847C"
+			(at 130.81 111.7599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 130.81 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 125.73 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "NPN transistor, base/emitter/collector"
+			(at 125.73 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value2" "0.1A"
+			(at 125.73 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value3" "45V"
+			(at 125.73 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "id" "185"
+			(at 125.73 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "263740ee-1dc9-4171-9af8-691f0e533129")
+		)
+		(pin "1"
+			(uuid "73d5db27-4b32-4e27-a3bd-b8c2f391a0ca")
+		)
+		(pin "3"
+			(uuid "70cce9c2-d838-4446-a7ca-36e9d4748ca6")
+		)
+		(instances
+			(project ""
+				(path "/ec3f6391-7407-4c27-99e3-1644552e971a"
+					(reference "Q101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 125.73 45.085 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b889e553-20bf-4b3b-b589-4d81fe708967")
+		(property "Reference" "JP102"
+			(at 129.032 42.672 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 126.873 43.3578 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 125.73 45.085 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 125.73 45.085 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 125.73 45.085 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "id" "0"
+			(at 125.73 45.085 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "2b4db91f-2c19-42f8-89f8-8687860fc997")
+		)
+		(pin "1"
+			(uuid "af6d8f15-aea0-4909-bc57-e6d0292fff17")
+		)
+		(instances
+			(project "audio_interface"
+				(path "/ec3f6391-7407-4c27-99e3-1644552e971a"
+					(reference "JP102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND1")
 		(at 81.28 118.11 0)
 		(unit 1)
@@ -5315,6 +6414,71 @@
 			(project "audio_interface"
 				(path "/ec3f6391-7407-4c27-99e3-1644552e971a"
 					(reference "#PWR0114")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 128.27 154.94 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c6ed7d13-ef5a-48c9-9dc5-bc17a6f60c05")
+		(property "Reference" "#PWR0115"
+			(at 128.27 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 128.397 159.3342 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 128.27 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 128.27 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e3ccdcc1-0f06-48f4-953a-462389ead9bf")
+		)
+		(instances
+			(project "audio_interface"
+				(path "/ec3f6391-7407-4c27-99e3-1644552e971a"
+					(reference "#PWR0115")
 					(unit 1)
 				)
 			)
@@ -5500,6 +6664,106 @@
 			(project ""
 				(path "/ec3f6391-7407-4c27-99e3-1644552e971a"
 					(reference "J107")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "default:levcsi_database/185")
+		(at 125.73 147.955 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f2fe6856-1d3f-4c72-a581-386122e774a8")
+		(property "Reference" "Q102"
+			(at 130.81 146.6849 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BC847C"
+			(at 130.81 149.2249 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 130.81 145.415 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 125.73 147.955 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "NPN transistor, base/emitter/collector"
+			(at 125.73 147.955 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value2" "0.1A"
+			(at 125.73 147.955 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value3" "45V"
+			(at 125.73 147.955 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "id" "185"
+			(at 125.73 147.955 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "263740ee-1dc9-4171-9af8-691f0e533129")
+		)
+		(pin "1"
+			(uuid "73d5db27-4b32-4e27-a3bd-b8c2f391a0ca")
+		)
+		(pin "3"
+			(uuid "70cce9c2-d838-4446-a7ca-36e9d4748ca6")
+		)
+		(instances
+			(project ""
+				(path "/ec3f6391-7407-4c27-99e3-1644552e971a"
+					(reference "Q102")
 					(unit 1)
 				)
 			)
