@@ -600,6 +600,177 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector_Generic:Conn_01x03"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x03"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:D"
 			(pin_numbers
 				(hide yes)
@@ -3641,16 +3812,16 @@
 		)
 		(uuid "0c76152b-3ec0-480b-a2b4-38f7390f4c42")
 	)
-	(text "1 - TX audio to RIG in\n2 - KEY\n3 - PTT\n4 - NC\n5 - RX audio to RIG out\n6 - GND\n7 - GND\n8 - GND\n9 - GND\n"
+	(text "J107 pinout: Standard RS232/V.24 pinout\nRTS: PTT\nDTR: KEY"
 		(exclude_from_sim no)
-		(at 234.95 127 0)
+		(at 20.828 107.696 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "1e4449ad-48a3-47a6-ab62-c8d2218da7a0")
+		(uuid "2c19d6aa-8bfb-4211-a5cc-ad77d74a867b")
 	)
 	(text "TX audio input.\nConnect it to soundcard speaker output"
 		(exclude_from_sim no)
@@ -3663,9 +3834,20 @@
 		)
 		(uuid "56a1b9c0-c7b2-4b1f-a1df-fe278f8e61a7")
 	)
+	(text "J104 is used to connect external devices to the serial port such as a GPS receiver."
+		(exclude_from_sim no)
+		(at 23.114 182.626 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8d0e8334-af14-4d17-b6ce-e35cc1843e7a")
+	)
 	(text "Radio (DCE)"
 		(exclude_from_sim no)
-		(at 232.918 26.416 0)
+		(at 235.204 16.51 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3698,7 +3880,7 @@
 	)
 	(text "Short JP102, JP103 and JP104 for wider audio.\nIf you do, don't populate T101 and T102.\nYou'll lose isolation."
 		(exclude_from_sim no)
-		(at 217.932 157.48 0)
+		(at 228.346 137.922 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3816,28 +3998,20 @@
 		(uuid "fa87efa2-f4f2-4611-9760-229548cfd6e7")
 	)
 	(no_connect
-		(at 43.18 151.13)
-		(uuid "08d7ded5-9c08-418e-bb81-027d84881ac6")
-	)
-	(no_connect
-		(at 43.18 143.51)
+		(at 43.18 128.27)
 		(uuid "1d7ee6e7-0b52-473f-8b66-441ebfd77a59")
 	)
 	(no_connect
-		(at 43.18 138.43)
+		(at 43.18 123.19)
 		(uuid "223a4137-eb87-4229-b89d-77ead3e7bdd5")
 	)
 	(no_connect
-		(at 43.18 153.67)
+		(at 43.18 138.43)
 		(uuid "6da840ff-f602-48f4-a2b6-66659ff98b32")
 	)
 	(no_connect
-		(at 43.18 156.21)
+		(at 43.18 140.97)
 		(uuid "c442957d-8f2d-4923-9748-7e6082362c0b")
-	)
-	(no_connect
-		(at 43.18 146.05)
-		(uuid "c6bb7edc-1002-47da-aa82-7323736d92dc")
 	)
 	(no_connect
 		(at 233.68 76.2)
@@ -3875,13 +4049,13 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 135.89) (xy 48.26 160.02)
+			(xy 57.15 143.51) (xy 55.245 143.51)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "05ade1b9-1528-4529-b38d-a5d2ef63ec37")
+		(uuid "037005fa-0e8f-4192-97b9-aae29710126d")
 	)
 	(wire
 		(pts
@@ -4005,7 +4179,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 148.59) (xy 76.2 148.59)
+			(xy 43.18 133.35) (xy 78.74 133.35)
 		)
 		(stroke
 			(width 0)
@@ -4022,6 +4196,16 @@
 			(type default)
 		)
 		(uuid "2af89a74-4734-4012-b9be-e1c8e9afa113")
+	)
+	(wire
+		(pts
+			(xy 53.975 138.43) (xy 57.15 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c574406-2884-4f04-b72b-39ad5fa4eedb")
 	)
 	(wire
 		(pts
@@ -4092,6 +4276,16 @@
 			(type default)
 		)
 		(uuid "3c1f7fbd-f727-478f-a545-5aa9d4a1a24e")
+	)
+	(wire
+		(pts
+			(xy 43.18 130.81) (xy 53.975 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41d21518-b864-467d-8d2e-dfb898398158")
 	)
 	(wire
 		(pts
@@ -4245,13 +4439,23 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 133.35) (xy 78.74 133.35)
+			(xy 55.245 143.51) (xy 55.245 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "646c994c-64c9-44f7-b46d-c72c7e5c360c")
+		(uuid "600ba37e-5372-4018-9bd3-377f2b8eb70d")
+	)
+	(wire
+		(pts
+			(xy 43.18 135.89) (xy 51.435 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60a0c080-7388-4bda-8759-42aada719104")
 	)
 	(wire
 		(pts
@@ -4345,16 +4549,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 148.59) (xy 76.2 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "87f39cde-0fde-4253-9e7e-bebb471557d1")
-	)
-	(wire
-		(pts
 			(xy 88.265 107.95) (xy 88.265 114.3)
 		)
 		(stroke
@@ -4365,13 +4559,23 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 140.97) (xy 72.39 95.25)
+			(xy 72.39 125.73) (xy 72.39 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "8a5449a2-d6d9-4461-a46a-58d6d09c3173")
+	)
+	(wire
+		(pts
+			(xy 53.975 130.81) (xy 53.975 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b43ebeb-bb48-4b88-8618-e70aa1cb90ae")
 	)
 	(wire
 		(pts
@@ -4515,6 +4719,16 @@
 	)
 	(wire
 		(pts
+			(xy 51.435 140.97) (xy 57.15 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aff70ebc-b547-4c01-ac62-883f7f0ff84f")
+	)
+	(wire
+		(pts
 			(xy 140.335 60.96) (xy 157.48 60.96)
 		)
 		(stroke
@@ -4525,7 +4739,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 161.29) (xy 35.56 165.1)
+			(xy 35.56 146.05) (xy 35.56 149.86)
 		)
 		(stroke
 			(width 0)
@@ -4585,7 +4799,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 140.97) (xy 72.39 140.97)
+			(xy 43.18 125.73) (xy 72.39 125.73)
 		)
 		(stroke
 			(width 0)
@@ -4665,7 +4879,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 135.89) (xy 48.26 135.89)
+			(xy 43.18 120.65) (xy 46.355 120.65)
 		)
 		(stroke
 			(width 0)
@@ -4815,6 +5029,16 @@
 	)
 	(wire
 		(pts
+			(xy 51.435 135.89) (xy 51.435 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee19ab2c-eb86-4ed6-a151-972425a49b40")
+	)
+	(wire
+		(pts
 			(xy 114.3 182.88) (xy 114.3 187.96)
 		)
 		(stroke
@@ -4873,7 +5097,875 @@
 		)
 		(uuid "fbca39b5-cda0-4916-9f3a-10771f534e6b")
 	)
-	(label "RX_OUT"
+	(table
+		(column_count 3)
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 22.86 34.925 34.925)
+		(row_heights 7.62 3.175 3.175)
+		(cells
+			(table_cell "RefDes"
+				(exclude_from_sim no)
+				(at 165.1 143.51 0)
+				(size 22.86 7.62)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "84e80501-e528-4712-872c-8a8de30f3b03")
+			)
+			(table_cell "PTT and MIC on same pin. Usually on HT radios like the FT4X"
+				(exclude_from_sim no)
+				(at 187.96 143.51 0)
+				(size 34.925 7.62)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "c011dae7-2f63-44e2-8599-1685191bce5d")
+			)
+			(table_cell "PTT amd MIC on separate pin"
+				(exclude_from_sim no)
+				(at 222.885 143.51 0)
+				(size 34.925 7.62)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "2326f530-56d7-4400-81a1-99ef91539fcb")
+			)
+			(table_cell "R103"
+				(exclude_from_sim no)
+				(at 165.1 151.13 0)
+				(size 22.86 3.175)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "bf5e7d28-5c34-4076-8b60-58155daa465c")
+			)
+			(table_cell "Mount"
+				(exclude_from_sim no)
+				(at 187.96 151.13 0)
+				(size 34.925 3.175)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "46baa53e-1496-4f51-8cb7-18284ad1df56")
+			)
+			(table_cell "DnP"
+				(exclude_from_sim no)
+				(at 222.885 151.13 0)
+				(size 34.925 3.175)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "8f6c5a70-011d-4ac5-bb64-8adcabf18e50")
+			)
+			(table_cell "C101"
+				(exclude_from_sim no)
+				(at 165.1 154.305 0)
+				(size 22.86 3.175)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "937562fa-b8b4-4d2e-8b91-8f624b2c20fb")
+			)
+			(table_cell "Mount a capacitor as indicated"
+				(exclude_from_sim no)
+				(at 187.96 154.305 0)
+				(size 34.925 3.175)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "dda1e888-c061-4f07-bcd4-4f3ac75a2b27")
+			)
+			(table_cell "Mount a 0 OHM resistor"
+				(exclude_from_sim no)
+				(at 222.885 154.305 0)
+				(size 34.925 3.175)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "09af562f-78ad-47f4-aeba-9c4719b65d82")
+			)
+		)
+	)
+	(table
+		(column_count 3)
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 20.32 20.32 20.32)
+		(row_heights 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54 2.54)
+		(cells
+			(table_cell "J117 pin #"
+				(exclude_from_sim no)
+				(at 213.36 22.86 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "15031281-0617-479f-a625-5c5a02eccded")
+			)
+			(table_cell "Signal name"
+				(exclude_from_sim no)
+				(at 233.68 22.86 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "a240dc4e-8ce3-442f-b89a-7a03dd6bc5bb")
+			)
+			(table_cell "Comment"
+				(exclude_from_sim no)
+				(at 254 22.86 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "d2c8adce-b364-452a-a7d8-df4f6c73db50")
+			)
+			(table_cell "1"
+				(exclude_from_sim no)
+				(at 213.36 25.4 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "73ebfef6-2efb-41b1-b8a7-4e667ee7b0a6")
+			)
+			(table_cell "TX audio"
+				(exclude_from_sim no)
+				(at 233.68 25.4 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "a812f3e4-4a14-4745-b17e-813996a6b9f9")
+			)
+			(table_cell "RIG audio input"
+				(exclude_from_sim no)
+				(at 254 25.4 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "0448d212-86a5-4f9d-b6af-e8920542f9ef")
+			)
+			(table_cell "2"
+				(exclude_from_sim no)
+				(at 213.36 27.94 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "67ad70b6-9379-4640-81da-c8efdd063c7e")
+			)
+			(table_cell "KEY"
+				(exclude_from_sim no)
+				(at 233.68 27.94 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "2c196509-d12c-48ef-b3c6-c43e2d9cd5af")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 254 27.94 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "9b7ba583-c9d1-4ddd-8979-4987fb664237")
+			)
+			(table_cell "3"
+				(exclude_from_sim no)
+				(at 213.36 30.48 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "ca4235f8-ae57-444d-a245-186f79aaeb25")
+			)
+			(table_cell "PTT"
+				(exclude_from_sim no)
+				(at 233.68 30.48 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "f739991a-379a-41c9-ae61-ac93516ac54d")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 254 30.48 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "b805e87b-e2e3-4247-8846-15d15a3b6ce9")
+			)
+			(table_cell "4"
+				(exclude_from_sim no)
+				(at 213.36 33.02 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "7b1119f2-4a26-4dec-a82e-0456ac68d2af")
+			)
+			(table_cell "NC"
+				(exclude_from_sim no)
+				(at 233.68 33.02 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "a3e5e539-3fde-4b76-bc13-ec48b6ba5158")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 254 33.02 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "ff76369b-b3d7-48b7-b60b-615afa0bc8b5")
+			)
+			(table_cell "5"
+				(exclude_from_sim no)
+				(at 213.36 35.56 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "819bba55-97f0-498f-bf49-49dc5fe9d761")
+			)
+			(table_cell "RX audio"
+				(exclude_from_sim no)
+				(at 233.68 35.56 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "89240dac-cce0-422d-8262-22f1cc307385")
+			)
+			(table_cell "RIG audio output"
+				(exclude_from_sim no)
+				(at 254 35.56 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "05cd006a-116a-4f29-9801-0f2473419181")
+			)
+			(table_cell "6"
+				(exclude_from_sim no)
+				(at 213.36 38.1 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "567f7eff-0fd6-4032-bd13-1ef49c63ce6f")
+			)
+			(table_cell "GND"
+				(exclude_from_sim no)
+				(at 233.68 38.1 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "df318abd-9aef-4e3e-ba6a-6c6c15c1e183")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 254 38.1 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "d9866cf8-9392-4907-9734-b6b598b42971")
+			)
+			(table_cell "7"
+				(exclude_from_sim no)
+				(at 213.36 40.64 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "77ae21c4-9ba4-4b28-ba1b-49dfa2e6c0dd")
+			)
+			(table_cell "GND"
+				(exclude_from_sim no)
+				(at 233.68 40.64 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "b44f8147-e215-491d-b50d-d28b0824c418")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 254 40.64 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "7ee16009-0323-4ab3-8abc-74905888a2ba")
+			)
+			(table_cell "8"
+				(exclude_from_sim no)
+				(at 213.36 43.18 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "718cce12-cb4d-4e85-90d7-ea9ce3ea629a")
+			)
+			(table_cell "GND"
+				(exclude_from_sim no)
+				(at 233.68 43.18 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "faab2a53-a2cf-41c7-8d38-a186f2012cee")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 254 43.18 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "b4310736-0ebf-4f9c-8f18-d5fe7b5012ef")
+			)
+			(table_cell "9"
+				(exclude_from_sim no)
+				(at 213.36 45.72 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "797f93fc-4d4e-43b6-b404-cb1e88de8258")
+			)
+			(table_cell "GND"
+				(exclude_from_sim no)
+				(at 233.68 45.72 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "84f95f7c-20ac-47f6-901c-e3fdbf22b21d")
+			)
+			(table_cell ""
+				(exclude_from_sim no)
+				(at 254 45.72 0)
+				(size 20.32 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "f9095d89-df0a-44b9-9a29-8275ee74dd2e")
+			)
+		)
+	)
+	(table
+		(column_count 2)
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 25.4 25.4)
+		(row_heights 2.54 2.54 2.54 2.54)
+		(cells
+			(table_cell "J104 pin #"
+				(exclude_from_sim no)
+				(at 23.495 185.42 0)
+				(size 25.4 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "1c9b3930-4efb-4012-a80a-3f5864a31521")
+			)
+			(table_cell "Signal name"
+				(exclude_from_sim no)
+				(at 48.895 185.42 0)
+				(size 25.4 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "754241cc-0d64-4f30-bda7-316b40b17f7a")
+			)
+			(table_cell "1"
+				(exclude_from_sim no)
+				(at 23.495 187.96 0)
+				(size 25.4 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "4f2c7f4a-7bf2-4d1b-84ed-13c7dfe90e47")
+			)
+			(table_cell "GND"
+				(exclude_from_sim no)
+				(at 48.895 187.96 0)
+				(size 25.4 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "492c12fa-55ea-407f-8037-f25a6c0ac3dd")
+			)
+			(table_cell "2"
+				(exclude_from_sim no)
+				(at 23.495 190.5 0)
+				(size 25.4 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "65203006-9f25-4b1d-bb54-210ab7fbd08f")
+			)
+			(table_cell "RXD"
+				(exclude_from_sim no)
+				(at 48.895 190.5 0)
+				(size 25.4 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "c9c7196b-6002-450d-bf7e-8d27acbd9eef")
+			)
+			(table_cell "3"
+				(exclude_from_sim no)
+				(at 23.495 193.04 0)
+				(size 25.4 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "ea360c8d-7f6b-404b-b9cc-74b39ce1fca8")
+			)
+			(table_cell "TXD"
+				(exclude_from_sim no)
+				(at 48.895 193.04 0)
+				(size 25.4 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "f35a8ac1-ae79-426e-b7a8-517b94f72076")
+			)
+		)
+	)
+	(label "RX_audio_DTE"
 		(at 53.34 43.18 0)
 		(effects
 			(font
@@ -4894,7 +5986,7 @@
 		(uuid "0d19f5fb-0fbc-4e93-81c5-a7910f57dd8f")
 	)
 	(label "DTR"
-		(at 59.69 140.97 0)
+		(at 59.69 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4903,7 +5995,7 @@
 		)
 		(uuid "1471b444-be7c-4239-97ef-10889e6ea96c")
 	)
-	(label "audio_out"
+	(label "TX_audio_DCE"
 		(at 201.93 60.96 0)
 		(effects
 			(font
@@ -4913,7 +6005,7 @@
 		)
 		(uuid "36688eb1-79c4-4f29-865a-50ffc957e97a")
 	)
-	(label "audio_in"
+	(label "RX_audio_DCE"
 		(at 201.295 81.28 0)
 		(effects
 			(font
@@ -4924,7 +6016,7 @@
 		(uuid "583bb4d7-ec76-408b-9ed5-1eabaf03dc2d")
 	)
 	(label "RTS"
-		(at 59.69 148.59 0)
+		(at 59.69 133.35 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4933,7 +6025,7 @@
 		)
 		(uuid "68ab37fc-112f-4eb9-b020-57d9f7425b61")
 	)
-	(label "TX_IN"
+	(label "TX_audio_DTE"
 		(at 53.975 50.8 0)
 		(effects
 			(font
@@ -5961,6 +7053,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 62.23 140.97 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "07e68fa3-6a89-443a-b191-555035cc2c6c")
+		(property "Reference" "J104"
+			(at 64.77 142.2401 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 64.77 139.7001 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 62.23 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 62.23 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 62.23 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "id" "0"
+			(at 62.23 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c0f137fd-6584-4a56-b3f4-7906c5089cbe")
+		)
+		(pin "2"
+			(uuid "083408a3-8f2e-4ad2-848c-d79c3be07df5")
+		)
+		(pin "3"
+			(uuid "62b636d5-35d6-4c1f-a3b7-80fad26142db")
+		)
+		(instances
+			(project ""
+				(path "/ec3f6391-7407-4c27-99e3-1644552e971a"
+					(reference "J104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:DE9_Receptacle_MountingHoles")
 		(at 241.3 71.12 0)
 		(unit 1)
@@ -6329,6 +7503,72 @@
 			(project ""
 				(path "/ec3f6391-7407-4c27-99e3-1644552e971a"
 					(reference "D104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND1")
+		(at 55.245 144.78 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3f6285aa-b30e-41fd-8e42-df5fb32ad73e")
+		(property "Reference" "#PWR0118"
+			(at 55.245 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND1"
+			(at 55.245 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 55.245 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.245 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND1\" , ground"
+			(at 55.245 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "57c08ba8-d004-44a6-a051-0b3f61dfecca")
+		)
+		(instances
+			(project "audio_interface"
+				(path "/ec3f6391-7407-4c27-99e3-1644552e971a"
+					(reference "#PWR0118")
 					(unit 1)
 				)
 			)
@@ -7822,7 +9062,7 @@
 	)
 	(symbol
 		(lib_id "default:levcsi_database/330")
-		(at 35.56 146.05 0)
+		(at 35.56 130.81 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7832,7 +9072,7 @@
 		(fields_autoplaced yes)
 		(uuid "ed60ab38-f12e-40bd-88ef-4c60874e500f")
 		(property "Reference" "J107"
-			(at 35.56 128.27 0)
+			(at 35.56 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7840,7 +9080,7 @@
 			)
 		)
 		(property "Value" "DB-9RS-C"
-			(at 35.56 130.81 0)
+			(at 35.56 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7848,7 +9088,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Dsub:DSUB-9_Female_Horizontal_P2.77x2.84mm_EdgePinOffset7.70mm_Housed_MountingHolesOffset9.12mm"
-			(at 35.56 146.05 0)
+			(at 35.56 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7857,7 +9097,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 35.56 146.05 0)
+			(at 35.56 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7866,7 +9106,7 @@
 			)
 		)
 		(property "Description" "9-pin D-SUB connector, pins (male), Mounting Hole"
-			(at 35.56 146.05 0)
+			(at 35.56 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7875,7 +9115,7 @@
 			)
 		)
 		(property "Value2" ""
-			(at 35.56 146.05 0)
+			(at 35.56 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7884,7 +9124,7 @@
 			)
 		)
 		(property "Value3" ""
-			(at 35.56 146.05 0)
+			(at 35.56 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7893,7 +9133,7 @@
 			)
 		)
 		(property "id" "330"
-			(at 35.56 146.05 0)
+			(at 35.56 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8042,7 +9282,7 @@
 	)
 	(symbol
 		(lib_id "power:GND1")
-		(at 35.56 165.1 0)
+		(at 35.56 149.86 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8051,7 +9291,7 @@
 		(fields_autoplaced yes)
 		(uuid "f4cd3cd4-064f-420d-93a9-b6acd5a76d62")
 		(property "Reference" "#PWR0107"
-			(at 35.56 171.45 0)
+			(at 35.56 156.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8060,7 +9300,7 @@
 			)
 		)
 		(property "Value" "GND1"
-			(at 35.56 170.18 0)
+			(at 35.56 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8068,7 +9308,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 35.56 165.1 0)
+			(at 35.56 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8077,7 +9317,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 35.56 165.1 0)
+			(at 35.56 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8086,7 +9326,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND1\" , ground"
-			(at 35.56 165.1 0)
+			(at 35.56 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8108,7 +9348,7 @@
 	)
 	(symbol
 		(lib_id "power:GND1")
-		(at 48.26 160.02 0)
+		(at 46.355 120.65 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8117,7 +9357,7 @@
 		(fields_autoplaced yes)
 		(uuid "f5a89d5e-f5be-4a61-b61f-db6c83f5d89c")
 		(property "Reference" "#PWR0106"
-			(at 48.26 166.37 0)
+			(at 52.705 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8126,15 +9366,16 @@
 			)
 		)
 		(property "Value" "GND1"
-			(at 48.26 165.1 0)
+			(at 49.53 120.6499 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 48.26 160.02 0)
+			(at 46.355 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8143,7 +9384,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 160.02 0)
+			(at 46.355 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8152,7 +9393,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND1\" , ground"
-			(at 48.26 160.02 0)
+			(at 46.355 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
