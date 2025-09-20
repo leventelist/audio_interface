@@ -939,26 +939,24 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R"
-			(pin_numbers
-				(hide yes)
-			)
+		(symbol "Jumper:Jumper_3_Open"
 			(pin_names
 				(offset 0)
+				(hide yes)
 			)
 			(exclude_from_sim no)
-			(in_bom yes)
+			(in_bom no)
 			(on_board yes)
-			(property "Reference" "R"
-				(at 2.032 0 90)
+			(property "Reference" "JP"
+				(at -2.54 -2.54 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Value" "R"
-				(at 0 0 90)
+			(property "Value" "Jumper_3_Open"
+				(at 0 2.794 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -966,7 +964,7 @@
 				)
 			)
 			(property "Footprint" ""
-				(at -1.778 0 90)
+				(at 0 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -983,7 +981,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Resistor"
+			(property "Description" "Jumper, 3-pole, both open"
 				(at 0 0 0)
 				(effects
 					(font
@@ -992,7 +990,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_keywords" "R res resistor"
+			(property "ki_keywords" "Jumper SPDT"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1001,7 +999,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "R_*"
+			(property "ki_fp_filters" "Jumper* TestPoint*3Pads* TestPoint*Bridge*"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1010,12 +1008,34 @@
 					(hide yes)
 				)
 			)
-			(symbol "R_0_1"
-				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
+			(symbol "Jumper_3_Open_0_0"
+				(circle
+					(center -3.302 0)
+					(radius 0.508)
 					(stroke
-						(width 0.254)
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.302 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -1023,11 +1043,49 @@
 					)
 				)
 			)
-			(symbol "R_1_1"
+			(symbol "Jumper_3_Open_0_1"
+				(arc
+					(start -3.048 1.016)
+					(mid -1.651 1.4992)
+					(end -0.254 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.508) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.651 1.4992)
+					(end 3.048 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Jumper_3_Open_1_1"
 				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name "~"
+					(at -6.35 0 0)
+					(length 2.54)
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1044,8 +1102,8 @@
 				)
 				(pin passive line
 					(at 0 -3.81 90)
-					(length 1.27)
-					(name "~"
+					(length 2.54)
+					(name "C"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1053,6 +1111,24 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2983,6 +3059,157 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "default:levcsi_database/672"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "330R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value2" "0.25W"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value3" "1%"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "id" "672"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Resistor_SMD:R_1206_3216Metric"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "levcsi_database/672_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "levcsi_database/672_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "default:levcsi_database/70"
 			(pin_numbers
 				(hide yes)
@@ -3920,6 +4147,12 @@
 		(uuid "5b9e522b-3136-48b3-ad2d-066f2680ec64")
 	)
 	(junction
+		(at 170.815 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "604a908c-0fa4-4ddc-a23a-69fce5974404")
+	)
+	(junction
 		(at 231.14 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3944,6 +4177,12 @@
 		(uuid "94d380d4-c332-49e4-ac50-849c1e8e8f8e")
 	)
 	(junction
+		(at 154.94 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a20d6356-c0a2-44b4-adac-af7d30f54e50")
+	)
+	(junction
 		(at 138.43 133.35)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3960,12 +4199,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b784f96f-93f7-40ac-847c-7038b61bb3dd")
-	)
-	(junction
-		(at 184.15 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d5829153-6c22-4a84-9f72-a21210289942")
 	)
 	(junction
 		(at 88.265 95.25)
@@ -4069,7 +4302,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 20.32) (xy 108.585 20.32)
+			(xy 81.28 20.32) (xy 108.585 20.32)
 		)
 		(stroke
 			(width 0)
@@ -4129,7 +4362,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 43.18) (xy 73.66 43.18)
+			(xy 25.4 43.18) (xy 81.28 43.18)
 		)
 		(stroke
 			(width 0)
@@ -4169,6 +4402,16 @@
 	)
 	(wire
 		(pts
+			(xy 164.465 49.53) (xy 154.94 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "228f50b8-4374-4dc9-bf1d-9e03a5859ce4")
+	)
+	(wire
+		(pts
 			(xy 233.68 66.04) (xy 215.9 66.04)
 		)
 		(stroke
@@ -4176,6 +4419,16 @@
 			(type default)
 		)
 		(uuid "25d43371-b528-4b6e-be08-795368a651c3")
+	)
+	(wire
+		(pts
+			(xy 170.815 60.96) (xy 233.68 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "276caf34-f44e-46bf-ae86-7995465216a6")
 	)
 	(wire
 		(pts
@@ -4269,6 +4522,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 49.53) (xy 184.15 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b5c733d-4ba4-43a2-a8d3-2c3d51a9d3fe")
+	)
+	(wire
+		(pts
 			(xy 233.68 78.74) (xy 231.14 78.74)
 		)
 		(stroke
@@ -4276,6 +4539,16 @@
 			(type default)
 		)
 		(uuid "3c1f7fbd-f727-478f-a545-5aa9d4a1a24e")
+	)
+	(wire
+		(pts
+			(xy 154.94 49.53) (xy 154.94 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ea0c01c-4890-4253-99f8-ee02713f7c69")
 	)
 	(wire
 		(pts
@@ -4296,6 +4569,16 @@
 			(type default)
 		)
 		(uuid "41e7e8a4-c601-4477-9eef-d613535ae4ef")
+	)
+	(wire
+		(pts
+			(xy 154.94 60.96) (xy 157.48 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4311c74f-fb01-469b-a8e1-6613e3bc8cd6")
 	)
 	(wire
 		(pts
@@ -4389,16 +4672,6 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 60.96) (xy 184.15 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56670bf9-c546-4dc7-9cdd-f3b88a6c3675")
-	)
-	(wire
-		(pts
 			(xy 81.28 60.96) (xy 108.585 60.96)
 		)
 		(stroke
@@ -4419,7 +4692,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 60.96) (xy 184.15 60.96)
+			(xy 165.1 60.96) (xy 170.815 60.96)
 		)
 		(stroke
 			(width 0)
@@ -4479,6 +4752,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.815 53.34) (xy 170.815 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69166ca8-d29c-4fa7-97ab-ede32e9318a7")
+	)
+	(wire
+		(pts
 			(xy 120.65 71.12) (xy 120.65 73.66)
 		)
 		(stroke
@@ -4526,6 +4809,16 @@
 			(type default)
 		)
 		(uuid "7f8f1680-18a7-4b48-a9e2-a97474f2f224")
+	)
+	(wire
+		(pts
+			(xy 177.165 49.53) (xy 184.15 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80a94d79-adb5-466b-a619-29c4dfd66064")
 	)
 	(wire
 		(pts
@@ -4699,13 +4992,13 @@
 	)
 	(wire
 		(pts
-			(xy 88.265 95.25) (xy 81.915 95.25)
+			(xy 81.915 95.25) (xy 88.265 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a6a236f7-7377-40ce-a3a1-3c0231dec4d9")
+		(uuid "a6b5b7d2-fd89-4323-bb8c-12ee10e94212")
 	)
 	(wire
 		(pts
@@ -4729,7 +5022,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.335 60.96) (xy 157.48 60.96)
+			(xy 140.335 60.96) (xy 154.94 60.96)
 		)
 		(stroke
 			(width 0)
@@ -4989,7 +5282,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 43.18) (xy 73.66 20.32)
+			(xy 81.28 43.18) (xy 81.28 20.32)
 		)
 		(stroke
 			(width 0)
@@ -5086,192 +5379,6 @@
 			(type default)
 		)
 		(uuid "f9a7cdd3-634a-4e63-8052-ec94f4f5ebbb")
-	)
-	(wire
-		(pts
-			(xy 184.15 60.96) (xy 233.68 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fbca39b5-cda0-4916-9f3a-10771f534e6b")
-	)
-	(table
-		(column_count 3)
-		(border
-			(external yes)
-			(header yes)
-			(stroke
-				(width 0)
-				(type solid)
-			)
-		)
-		(separators
-			(rows yes)
-			(cols yes)
-			(stroke
-				(width 0)
-				(type solid)
-			)
-		)
-		(column_widths 22.86 34.925 34.925)
-		(row_heights 7.62 3.175 3.175)
-		(cells
-			(table_cell "RefDes"
-				(exclude_from_sim no)
-				(at 165.1 143.51 0)
-				(size 22.86 7.62)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "84e80501-e528-4712-872c-8a8de30f3b03")
-			)
-			(table_cell "PTT and MIC on same pin. Usually on HT radios like the FT4X"
-				(exclude_from_sim no)
-				(at 187.96 143.51 0)
-				(size 34.925 7.62)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "c011dae7-2f63-44e2-8599-1685191bce5d")
-			)
-			(table_cell "PTT amd MIC on separate pin"
-				(exclude_from_sim no)
-				(at 222.885 143.51 0)
-				(size 34.925 7.62)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "2326f530-56d7-4400-81a1-99ef91539fcb")
-			)
-			(table_cell "R103"
-				(exclude_from_sim no)
-				(at 165.1 151.13 0)
-				(size 22.86 3.175)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "bf5e7d28-5c34-4076-8b60-58155daa465c")
-			)
-			(table_cell "Mount"
-				(exclude_from_sim no)
-				(at 187.96 151.13 0)
-				(size 34.925 3.175)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "46baa53e-1496-4f51-8cb7-18284ad1df56")
-			)
-			(table_cell "DnP"
-				(exclude_from_sim no)
-				(at 222.885 151.13 0)
-				(size 34.925 3.175)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "8f6c5a70-011d-4ac5-bb64-8adcabf18e50")
-			)
-			(table_cell "C101"
-				(exclude_from_sim no)
-				(at 165.1 154.305 0)
-				(size 22.86 3.175)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "937562fa-b8b4-4d2e-8b91-8f624b2c20fb")
-			)
-			(table_cell "Mount a capacitor as indicated"
-				(exclude_from_sim no)
-				(at 187.96 154.305 0)
-				(size 34.925 3.175)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "dda1e888-c061-4f07-bcd4-4f3ac75a2b27")
-			)
-			(table_cell "Mount a 0 OHM resistor"
-				(exclude_from_sim no)
-				(at 222.885 154.305 0)
-				(size 34.925 3.175)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "09af562f-78ad-47f4-aeba-9c4719b65d82")
-			)
-		)
 	)
 	(table
 		(column_count 3)
@@ -5824,6 +5931,131 @@
 				(type solid)
 			)
 		)
+		(column_widths 21.59 8.89)
+		(row_heights 5.715 7.62 7.62)
+		(cells
+			(table_cell "PTT/Mic configuration"
+				(exclude_from_sim no)
+				(at 146.05 67.31 0)
+				(size 21.59 5.715)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "0b1a8060-bc8f-42d5-a5ef-5f1d316e54ad")
+			)
+			(table_cell "JP105 setting"
+				(exclude_from_sim no)
+				(at 167.64 67.31 0)
+				(size 8.89 5.715)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "5bc76340-6cf3-4f1d-9e81-1f8185d4a9ad")
+			)
+			(table_cell "Normal radio with separate PTT and mic signal"
+				(exclude_from_sim no)
+				(at 146.05 73.025 0)
+				(size 21.59 7.62)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "fcd06a29-e5b5-493a-aa4f-e604368425b4")
+			)
+			(table_cell "1-2"
+				(exclude_from_sim no)
+				(at 167.64 73.025 0)
+				(size 8.89 7.62)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "499b1412-5299-45a2-90ff-d43de3452e71")
+			)
+			(table_cell "HT Radio with PTT and mic on the same line"
+				(exclude_from_sim no)
+				(at 146.05 80.645 0)
+				(size 21.59 7.62)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "a16ae41c-169e-47b6-9f13-2d7cec7a981d")
+			)
+			(table_cell "2-3"
+				(exclude_from_sim no)
+				(at 167.64 80.645 0)
+				(size 8.89 7.62)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "7507a5f2-88a2-4e41-b8c3-560b3ba558fc")
+			)
+		)
+	)
+	(table
+		(column_count 2)
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
 		(column_widths 25.4 25.4)
 		(row_heights 2.54 2.54 2.54 2.54)
 		(cells
@@ -6279,82 +6511,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 82.55 133.35 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005e9fe912")
-		(property "Reference" "R101"
-			(at 82.55 128.0922 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1.2k"
-			(at 82.55 130.4036 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
-			(at 82.55 131.572 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 82.55 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 82.55 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "id" "597"
-			(at 82.55 133.35 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "3ca24610-a2b6-40c9-9a48-22b06277c190")
-		)
-		(pin "1"
-			(uuid "92ba0654-41dc-47ac-b382-c9e0c7994e39")
-		)
-		(instances
-			(project ""
-				(path "/ec3f6391-7407-4c27-99e3-1644552e971a"
-					(reference "R101")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
 		(at 127 182.88 0)
 		(unit 1)
@@ -6508,7 +6664,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005ea19f0b")
 		(property "Reference" "T101"
-			(at 125.73 15.7226 0)
+			(at 125.73 15.2146 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6516,7 +6672,7 @@
 			)
 		)
 		(property "Value" "SM-LP-5001"
-			(at 125.73 18.034 0)
+			(at 125.73 17.526 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6608,7 +6764,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005ea1bb24")
 		(property "Reference" "T102"
-			(at 125.73 56.3626 0)
+			(at 125.73 55.8546 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6616,7 +6772,7 @@
 			)
 		)
 		(property "Value" "SM-LP-5001"
-			(at 125.73 58.674 0)
+			(at 125.73 58.166 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7053,6 +7209,101 @@
 		)
 	)
 	(symbol
+		(lib_id "default:levcsi_database/672")
+		(at 82.55 133.35 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0246cde2-10bd-490e-8545-d7a3ba1761db")
+		(property "Reference" "R101"
+			(at 82.55 127 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330R"
+			(at 82.55 129.54 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+			(at 82.55 135.128 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 82.55 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 82.55 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value2" "0.25W"
+			(at 82.55 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value3" "1%"
+			(at 82.55 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "id" "672"
+			(at 82.55 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "481be202-f671-4742-961e-d16e2b993763")
+		)
+		(pin "1"
+			(uuid "3a473fc8-c5ee-45a3-8531-de5c65fb0c87")
+		)
+		(instances
+			(project ""
+				(path "/ec3f6391-7407-4c27-99e3-1644552e971a"
+					(reference "R101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
 		(at 62.23 140.97 0)
 		(mirror x)
@@ -7231,6 +7482,101 @@
 			(project "audio_interface"
 				(path "/ec3f6391-7407-4c27-99e3-1644552e971a"
 					(reference "J117")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "default:levcsi_database/672")
+		(at 78.105 95.25 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "14812ec5-f264-4f06-ae9f-fc27597400ee")
+		(property "Reference" "R102"
+			(at 78.105 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330R"
+			(at 78.105 91.44 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+			(at 78.105 97.028 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 78.105 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 78.105 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value2" "0.25W"
+			(at 78.105 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value3" "1%"
+			(at 78.105 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "id" "672"
+			(at 78.105 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "481be202-f671-4742-961e-d16e2b993763")
+		)
+		(pin "1"
+			(uuid "3a473fc8-c5ee-45a3-8531-de5c65fb0c87")
+		)
+		(instances
+			(project ""
+				(path "/ec3f6391-7407-4c27-99e3-1644552e971a"
+					(reference "R102")
 					(unit 1)
 				)
 			)
@@ -8256,82 +8602,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 78.105 95.25 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "91e00de6-ce03-43e0-a973-73a90556f9b8")
-		(property "Reference" "R102"
-			(at 78.105 89.9922 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1.2k"
-			(at 78.105 92.3036 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
-			(at 78.105 93.472 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 78.105 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 78.105 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "id" "597"
-			(at 78.105 95.25 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "03d7365a-00c4-467c-9937-b00018186d6e")
-		)
-		(pin "1"
-			(uuid "4a6a1f5f-a85d-4399-9d66-85b1edee5bf7")
-		)
-		(instances
-			(project "audio_interface"
-				(path "/ec3f6391-7407-4c27-99e3-1644552e971a"
-					(reference "R102")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 231.14 92.71 0)
 		(unit 1)
@@ -8861,6 +9131,86 @@
 			(project "audio_interface"
 				(path "/ec3f6391-7407-4c27-99e3-1644552e971a"
 					(reference "#PWR0104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:Jumper_3_Open")
+		(at 170.815 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d318d4aa-355f-4f36-a6a7-046eb14c356b")
+		(property "Reference" "JP105"
+			(at 170.815 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Jumper_3_Open"
+			(at 170.815 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 170.815 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 170.815 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Jumper, 3-pole, both open"
+			(at 170.815 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "id" "0"
+			(at 170.815 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "4649b904-1108-4660-80db-11dd815ff7bc")
+		)
+		(pin "3"
+			(uuid "8998afd9-9662-4716-9bea-d27c32221758")
+		)
+		(pin "1"
+			(uuid "38ba25e2-6b5e-4054-86f6-87e872e2d4ba")
+		)
+		(instances
+			(project ""
+				(path "/ec3f6391-7407-4c27-99e3-1644552e971a"
+					(reference "JP105")
 					(unit 1)
 				)
 			)
