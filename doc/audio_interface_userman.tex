@@ -86,6 +86,52 @@ The interface has an optically islated CW keying circuit. This is used to key th
 
 The interface is designed to be used with a sound card. It provides galvanic isolation between the radio and the computer. The interface is designed to be used with a sound card. It provides galvanic isolation between the radio and the computer.
 
+\subsection{Revision history}
+
+\begin{table}[ht!]
+	\centering
+	\begin{tabular}{|l|p{15cm}|}
+		\hline
+		Version & Description \\
+		\hline
+		v1.0.3 & Initial release \\
+		\hline
+		v1.1.0 & Added support for CW keying
+						\newline DCE connection replaced by DB9F connector for DCE connection
+						\newline Added DB9F connector for serial port connection to the DTE
+						\newline Remove the level setting potentiometers \\
+		\hline
+		v2.0.0 & Added support for direct solder connectors for soundcard interface
+						\newline Add connector for serial data line for external devices
+						\newline Added support for HT radios \\
+		\hline
+	\end{tabular}
+	\caption{Revision history}
+\end{table}
+
+
+\section{Abbreviations}
+
+\begin{table}[ht!]
+	\centering
+	\begin{tabular}{|l|p{10cm}|}
+		\hline
+		Abbreviation & Meaning \\
+		\hline
+		PTT & Push To Talk \\
+		\hline
+		CW & Continuous Wave mode\\
+		\hline
+		DCE & Data Communication Equipment
+				\newline AKA, the radio \\
+		\hline
+		DTE & Data Terminal Equipment
+				\newline AKA, the computer \\
+		\hline
+	\end{tabular}
+	\caption{Abbreviations}
+\end{table}
+
 \section{Features}
 
 \begin{itemize}
@@ -95,13 +141,19 @@ The interface is designed to be used with a sound card. It provides galvanic iso
 	\item PTT keying
 	\item CW keying
 	\item Wide frequency range: 0.25dB at 200Hz to 4kHz
+	\item Serial port data lines exposed
+	\item HT radio support with common PTT and microphone line
 \end{itemize}
 
 \section{Theory of operation}
 
 The device consists of two line matching transformer that provides galvanic insulation in TX and RX paths. The transformers exhibit low insertion loss on a wide frequency range.
 
-The PTT and CW keyer is isolated using optocoupleres.
+The PTT and CW keyer is isolated using optocouplers.
+
+There is an integrated decoupling capacitor on the microphone input to block DC voltage. The user can link the PTT line and the microphone line using a jumper (JP105). This is useful when using HT radios, where the PTT and microphone line is common.
+
+If you don't want this feature, simply solder a 0$\Omega$ resistor in the place of C101, and don't mount JP105 and R103.
 
 \subsection{Schematics}
 
@@ -116,7 +168,7 @@ If you ordered bare PCB, you should do the following:
 \begin{itemize}
 	\item Rinse the PCB with alcohol
 	\item Let the PCB dry
-	\item Solder the U101 and U102 (TLP185 optocoupler)
+	\item Solder the U101 and U102 (TLP185 optocouplers)
 	\item Solder D102 and D101
 	\item Solder the rest of the SMD components
 	\item Solder the connectors
@@ -131,19 +183,32 @@ On table \ref{tab:bom}, you can see the bill of material.
 
 \begin{table}[ht!]
 	\centering
-	\begin{tabular}{|c|c|p{2cm}|c|p{5cm}|}
+	\begin{tabular}{|p{2.5cm}|c|l|p{8cm}|}
 		\hline
-		Nr&Count&RefDes&Value&Footprint\\
-		\hline \hline
-		1&2&RV101, RV102&10k&Potentiometer\_THT: Potentiometer\_Bourns\_3296W\_Vertical\\
+		Reference & Qty & Value & Footprint \\
 		\hline
-		2&1&U101&TLP185&l\_optocoupler: 11-4M1S\\
 		\hline
-		3&1&R101&1.2k&Resistor\_SMD: R\_1206\_3216Metric\\
+		R103 & 1 & 4.7k & Resistor\_SMD:R\_1206\_3216Metric \\
 		\hline
-		4&2&T101, T102&SM-LP-5001&l\_transformer: SM\_LP\_5001\\
+		R101, R102 & 2 & 330R & Resistor\_SMD:R\_1206\_3216Metric \\
 		\hline
-		5&1&D101&TS4148&Diode\_SMD: D\_1206\_3216Metric\\
+		Q101, Q102 & 2 & BC847C & Package\_TO\_SOT\_SMD:SOT-23 \\
+		\hline
+		D104 & 1 & GRE & LED\_SMD:LED\_0603\_1608Metric \\
+		\hline
+		D103 & 1 & RED & LED\_SMD:LED\_0603\_1608Metric \\
+		\hline
+		T101, T102 & 2 & SM-LP-5001 & l\_transformer:SM\_LP\_5001 \\
+		\hline
+		U101, U102 & 2 & TLP185 & l\_optocoupler:11-4M1S \\
+		\hline
+		D101, D102 & 2 & TS4148 & Diode\_SMD:D\_1206\_3216Metric \\
+		\hline
+		J104 & 1 & Conn\_01x03 & PinHeader\_1x03\_P2.54mm\_Vertical \\
+		\hline
+		J107, J117 & 2 & DB-9RS-C & Connector\_Dsub:DSUB-9\_Female \\
+		\hline
+		C101 & 1 & 22u & Capacitor\_SMD:C\_1206\_3216Metric \\
 		\hline
 	\end{tabular}
 	\caption{\label{tab:bom}Bill of material}
@@ -152,7 +217,7 @@ On table \ref{tab:bom}, you can see the bill of material.
 
 \subsection{Testing}
 
-Test each input and output to shorts. The input and output terminals to ground should measure about 100 $\Omega$ to the ground. Test the input of the PTT circuit with a diode measurement function of a DVM. It should measure around 1.5V.
+Test each input and output for shorts. The input and output terminals should measure about 100 $\Omega$ to the ground. Test the input of the PTT circuit with a diode measurement function of a DVM. It should measure around 1.5V.
 
 \section{Setup}
 
