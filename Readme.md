@@ -27,7 +27,15 @@ The devices is equipped with a DB-9F connector that connects to the serial port 
 
 Audio signals are routed through audio transformers to provide galvanic isolation. DC blocking capacitors can be introduced to the audio paths both on the RX and TX loop at the radio (DCE) side. This is especially useful, if the device is used with HT (handheld transceiver) radio, which often uses balanced speaker output with DC offset. (Like the FT-4X.)
 
-The radio connection is also provided on a DB9-F connector.
+### Ground concept
+
+There are three GND connection in the board.
+
+1. GNDA is the analogue GND from the audio interface of the computer
+2. GND1 is the digital GND from the serial port of the computer
+3. GND is the ground of the transceiver.
+
+GNDA and GND1 can be shorted together using solderable jumpers JP101 and JP104 respectively. It is only advised to short grounds when no isolation is needed.
 
 ## Mounting options
 
@@ -35,8 +43,10 @@ The radio connection is also provided on a DB9-F connector.
 
 1. Isolation
     - Mount T101, T102, U101, U102
+    - Don't mount Q101, Q102
     - Leave open JP101, JP102, JP103, JP104
 2. High bandwidth
+    - Mount Q101, Q102
     - Don't mount T101, T102, U101, U102
     - Short JP101, JP102, JP103, JP104
 
@@ -63,6 +73,8 @@ The radio connection is also provided on a DB9-F connector.
 
 ### Connection to the sound card (DTE)
 
+Soldering pads.
+
 | Signal name | Connection | Comment                            |
 |-------------|------------|------------------------------------|
 | RX audio    |   J102     | To the mic input of the soundcard     |
@@ -71,17 +83,21 @@ The radio connection is also provided on a DB9-F connector.
 
 ### Serial connector (J107)
 
-This is a standard RS232/V.24 pinout.
+This is a standard RS232/V.24 pinout using DB9F connector.
 
 ### External serial device header (J104)
 
-| Signal name | Pin# | Pin# of external connector DB9F |Comment |
+3 pin header. This might be wired to an external DB9M connector. You obviously loose control lines, but in most cases, they are not needed anyays.
+
+| Signal name | Pin# | Pin# of external connector DB9M |Comment |
 |-------------|------|---------------------------------|--------|
 | GND         |  1   |          5                      |        |
 | RXD         |  2   |         2                       |        |
 | TXD         |  3   |          3                      |        |
 
 ### Radio (DCE) (J117)
+
+DB9F connector.
 
 | Signal name | Pin# | Comment |
 |-------------|------|---------|

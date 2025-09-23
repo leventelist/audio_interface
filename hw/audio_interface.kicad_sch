@@ -6,11 +6,11 @@
 	(paper "A4")
 	(title_block
 		(title "Audio interface for dgital modes")
-		(date "2020-04-21")
+		(date "2025-09-23")
 		(rev "v1.1.0")
 		(company "Logonex Bt.")
-		(comment 3 "HA 5 OGL")
-		(comment 4 "Drawn by Levente Kovacs")
+		(comment 1 "Drawn by Levente Kovacs")
+		(comment 3 "HA5OGL")
 	)
 	(lib_symbols
 		(symbol "Connector:DE9_Receptacle_MountingHoles"
@@ -5680,7 +5680,7 @@
 		(uuid "f9a7cdd3-634a-4e63-8052-ec94f4f5ebbb")
 	)
 	(table
-		(column_count 2)
+		(column_count 3)
 		(border
 			(external yes)
 			(header yes)
@@ -5697,7 +5697,7 @@
 				(type solid)
 			)
 		)
-		(column_widths 25.4 25.4)
+		(column_widths 25.4 25.4 32.385)
 		(row_heights 2.54 2.54 2.54 2.54)
 		(cells
 			(table_cell "J104 pin #"
@@ -5734,6 +5734,23 @@
 				)
 				(uuid "754241cc-0d64-4f30-bda7-316b40b17f7a")
 			)
+			(table_cell "External DB9M connector pin#"
+				(exclude_from_sim no)
+				(at 74.295 185.42 0)
+				(size 32.385 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "2c3a4488-b997-4d30-9830-a5562eeb1a63")
+			)
 			(table_cell "1"
 				(exclude_from_sim no)
 				(at 23.495 187.96 0)
@@ -5767,6 +5784,23 @@
 					(justify left top)
 				)
 				(uuid "492c12fa-55ea-407f-8037-f25a6c0ac3dd")
+			)
+			(table_cell "5"
+				(exclude_from_sim no)
+				(at 74.295 187.96 0)
+				(size 32.385 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "753c6e60-55e5-4982-b33a-5120df27699e")
 			)
 			(table_cell "2"
 				(exclude_from_sim no)
@@ -5802,6 +5836,23 @@
 				)
 				(uuid "c9c7196b-6002-450d-bf7e-8d27acbd9eef")
 			)
+			(table_cell "2"
+				(exclude_from_sim no)
+				(at 74.295 190.5 0)
+				(size 32.385 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "a72c59f7-5d18-4fd8-9da9-a548ed255651")
+			)
 			(table_cell "3"
 				(exclude_from_sim no)
 				(at 23.495 193.04 0)
@@ -5835,6 +5886,23 @@
 					(justify left top)
 				)
 				(uuid "f35a8ac1-ae79-426e-b7a8-517b94f72076")
+			)
+			(table_cell "3"
+				(exclude_from_sim no)
+				(at 74.295 193.04 0)
+				(size 32.385 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "97fc033e-3163-4825-9ece-ebefa91664d5")
 			)
 		)
 	)

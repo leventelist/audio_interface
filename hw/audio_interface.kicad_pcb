@@ -9,11 +9,11 @@
 	(paper "A4")
 	(title_block
 		(title "Audio Interface")
-		(date "2020-04-21")
+		(date "2025-09-23")
 		(rev "v1.1.0")
 		(company "Logonex Bt.")
-		(comment 3 "HA 5 OGL")
-		(comment 4 "Drawn By Levente Kovacs")
+		(comment 1 "Drawn By Levente Kovacs")
+		(comment 3 "HA5OGL")
 	)
 	(layers
 		(0 "F.Cu" signal)
