@@ -81,7 +81,7 @@ Soldering pads.
 | TX audio    |   J101     | To the speaker output of the soundcard |
 | GND         |   J103     | GND         |
 
-### Serial connector (J107)
+### Serial connector (J105)
 
 This is a standard RS232/V.24 pinout using DB9F connector.
 
@@ -95,7 +95,7 @@ This is a standard RS232/V.24 pinout using DB9F connector.
 | RXD         |  2   |         2                       |        |
 | TXD         |  3   |          3                      |        |
 
-### Radio (DCE) (J117)
+### Radio (DCE) (J106)
 
 DB9F connector.
 
