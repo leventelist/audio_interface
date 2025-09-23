@@ -1,5 +1,8 @@
 # Audio interface for HAM operators
 
+
+![Axonometric view of the audio interface](doc/img/audio_interface_axonometric.jpg)
+
 ## Features
 
 This device was designed to connect amateur radios to computers to operate digital modes.
