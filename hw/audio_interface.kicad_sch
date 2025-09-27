@@ -5947,165 +5947,6 @@
 		)
 	)
 	(table
-		(column_count 2)
-		(border
-			(external yes)
-			(header yes)
-			(stroke
-				(width 0)
-				(type solid)
-			)
-		)
-		(separators
-			(rows yes)
-			(cols yes)
-			(stroke
-				(width 0)
-				(type solid)
-			)
-		)
-		(column_widths 21.59 8.89)
-		(row_heights 5.715 7.62 7.62 3.81)
-		(cells
-			(table_cell "PTT/Mic configuration"
-				(exclude_from_sim no)
-				(at 146.05 65.405 0)
-				(size 21.59 5.715)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "0b1a8060-bc8f-42d5-a5ef-5f1d316e54ad")
-			)
-			(table_cell "JP105 setting"
-				(exclude_from_sim no)
-				(at 167.64 65.405 0)
-				(size 8.89 5.715)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "5bc76340-6cf3-4f1d-9e81-1f8185d4a9ad")
-			)
-			(table_cell "Normal radio with separate PTT and mic signal"
-				(exclude_from_sim no)
-				(at 146.05 71.12 0)
-				(size 21.59 7.62)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "fcd06a29-e5b5-493a-aa4f-e604368425b4")
-			)
-			(table_cell "1-2"
-				(exclude_from_sim no)
-				(at 167.64 71.12 0)
-				(size 8.89 7.62)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "499b1412-5299-45a2-90ff-d43de3452e71")
-			)
-			(table_cell "HT Radio with PTT and mic on the same line"
-				(exclude_from_sim no)
-				(at 146.05 78.74 0)
-				(size 21.59 7.62)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "a16ae41c-169e-47b6-9f13-2d7cec7a981d")
-			)
-			(table_cell "2-3"
-				(exclude_from_sim no)
-				(at 167.64 78.74 0)
-				(size 8.89 7.62)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "7507a5f2-88a2-4e41-b8c3-560b3ba558fc")
-			)
-			(table_cell "DC separation only"
-				(exclude_from_sim no)
-				(at 146.05 86.36 0)
-				(size 21.59 3.81)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "36904a6c-d172-4d74-a2f3-bb5743f0a6ed")
-			)
-			(table_cell "None"
-				(exclude_from_sim no)
-				(at 167.64 86.36 0)
-				(size 8.89 3.81)
-				(margins 0.9525 0.9525 0.9525 0.9525)
-				(span 1 1)
-				(fill
-					(type none)
-				)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-				(uuid "fae33886-c8d5-446d-8be5-e44d676cc872")
-			)
-		)
-	)
-	(table
 		(column_count 3)
 		(border
 			(external yes)
@@ -6126,7 +5967,7 @@
 		(column_widths 20.32 20.32 41.91)
 		(row_heights 2.54 2.54 2.54 2.54 2.54 5.08 5.08 2.54 2.54 5.08)
 		(cells
-			(table_cell "J117 pin #"
+			(table_cell "J106 pin #"
 				(exclude_from_sim no)
 				(at 199.39 13.97 0)
 				(size 20.32 2.54)
@@ -6635,6 +6476,165 @@
 					(justify left top)
 				)
 				(uuid "f9095d89-df0a-44b9-9a29-8275ee74dd2e")
+			)
+		)
+	)
+	(table
+		(column_count 2)
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 21.59 8.89)
+		(row_heights 5.715 7.62 7.62 3.81)
+		(cells
+			(table_cell "PTT/Mic configuration"
+				(exclude_from_sim no)
+				(at 146.05 65.405 0)
+				(size 21.59 5.715)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "0b1a8060-bc8f-42d5-a5ef-5f1d316e54ad")
+			)
+			(table_cell "JP105 setting"
+				(exclude_from_sim no)
+				(at 167.64 65.405 0)
+				(size 8.89 5.715)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "5bc76340-6cf3-4f1d-9e81-1f8185d4a9ad")
+			)
+			(table_cell "Normal radio with separate PTT and mic signal"
+				(exclude_from_sim no)
+				(at 146.05 71.12 0)
+				(size 21.59 7.62)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "fcd06a29-e5b5-493a-aa4f-e604368425b4")
+			)
+			(table_cell "1-2"
+				(exclude_from_sim no)
+				(at 167.64 71.12 0)
+				(size 8.89 7.62)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "499b1412-5299-45a2-90ff-d43de3452e71")
+			)
+			(table_cell "HT Radio with PTT and mic on the same line"
+				(exclude_from_sim no)
+				(at 146.05 78.74 0)
+				(size 21.59 7.62)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "a16ae41c-169e-47b6-9f13-2d7cec7a981d")
+			)
+			(table_cell "2-3"
+				(exclude_from_sim no)
+				(at 167.64 78.74 0)
+				(size 8.89 7.62)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "7507a5f2-88a2-4e41-b8c3-560b3ba558fc")
+			)
+			(table_cell "DC separation only"
+				(exclude_from_sim no)
+				(at 146.05 86.36 0)
+				(size 21.59 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "36904a6c-d172-4d74-a2f3-bb5743f0a6ed")
+			)
+			(table_cell "None"
+				(exclude_from_sim no)
+				(at 167.64 86.36 0)
+				(size 8.89 3.81)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "fae33886-c8d5-446d-8be5-e44d676cc872")
 			)
 		)
 	)
